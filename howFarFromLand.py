@@ -329,6 +329,7 @@ if __name__ == "__main__":
         # Create axis ...
         ax = pyguymer3.geo.add_axis(
             fg,
+            add_background = False,
             add_coastlines = False,
              add_gridlines = False,
                      debug = args.debug,
